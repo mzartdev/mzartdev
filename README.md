@@ -9,9 +9,10 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
 ### 🚀 Featured Product & Public Code
 
 * **[EU Invoice API (`euinvoiceapi.com`)](https://euinvoiceapi.com)** — Stateless B2B REST API & zero-retention browser workflow for European e-invoicing (**EN 16931**, **XRechnung 3.0**, and **ZUGFeRD PDF/A-3**) with official KoSIT validation, Stripe EU VAT billing, and GitOps-managed Kubernetes infrastructure.
-  * 📦 **Public Integration Examples (Node.js, Python, PHP, Java, cURL):** [euinvoiceapi/euinvoice-api-examples](https://github.com)
-  * 📦 **Official TypeScript / JavaScript SDK:** `npm install @euinvoiceapi/sdk`
-  * 📖 **Interactive API Reference:** [https://euinvoiceapi.com](https://euinvoiceapi.com)
+  * 📦 **Public Integration Examples (Node.js, Python, PHP, Java, cURL):** [euinvoiceapi/euinvoice-api-examples](https://github.com/euinvoiceapi/euinvoice-api-examples)
+  * 📦 **TypeScript / JavaScript Client Repository:** [euinvoiceapi/euinvoice-api-js](https://github.com/euinvoiceapi/euinvoice-api-js) (`npm install @euinvoiceapi/client`)
+  * 📖 **Interactive API Reference:** [https://euinvoiceapi.com/docs](https://euinvoiceapi.com/docs)
+
 
 ---
 
@@ -26,5 +27,5 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
 ### 📫 Contact & Direct B2B Inquiries
 
 * 🌐 **Website & Case Studies:** [mzartdev.com](https://mzartdev.com)
-* 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* 💼 **LinkedIn:** [linkedin.com/company/mzartdev](https://www.linkedin.com/company/mzartdev)
 * ✉️ **Direct Email:** [contact@mzartdev.com](mailto:contact@mzartdev.com)
