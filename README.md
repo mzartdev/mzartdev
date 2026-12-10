@@ -12,7 +12,8 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
   * 📦 **Public Integration Examples (Node.js, Python, PHP, Java, cURL):** [euinvoiceapi/euinvoice-api-examples](https://github.com/euinvoiceapi/euinvoice-api-examples)
   * 📦 **TypeScript / JavaScript Client Repository:** [euinvoiceapi/euinvoice-api-js](https://github.com/euinvoiceapi/euinvoice-api-js) (`npm install @euinvoiceapi/client`)
   * 📖 **Interactive API Reference:** [https://euinvoiceapi.com/docs](https://euinvoiceapi.com/docs)
-
+  * 📦 **TypeScript / JavaScript Client:** [`npm install @euinvoiceapi/client`](https://www.npmjs.com/package/@euinvoiceapi/client)
+  * 📖 **Interactive API Reference:** [https://euinvoiceapi.com](https://euinvoiceapi.com)
 
 ---
 
