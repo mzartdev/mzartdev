@@ -9,11 +9,11 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
 ### 🚀 Featured Product & Public Code
 
 * **[EU Invoice API (`euinvoiceapi.com`)](https://euinvoiceapi.com)** — Stateless B2B REST API & zero-retention browser workflow for European e-invoicing (**EN 16931**, **XRechnung 3.0**, and **ZUGFeRD PDF/A-3**) with official KoSIT validation, Stripe EU VAT billing, and GitOps-managed Kubernetes infrastructure.
-  * 📦 **Public Integration Examples (Node.js, Python, PHP, Java, cURL):** [euinvoiceapi/euinvoice-api-examples](https://github.com/euinvoiceapi/euinvoice-api-examples)
-  * 📦 **TypeScript / JavaScript Client Repository:** [euinvoiceapi/euinvoice-api-js](https://github.com/euinvoiceapi/euinvoice-api-js) (`npm install @euinvoiceapi/client`)
-  * 📖 **Interactive API Reference:** [https://euinvoiceapi.com/docs](https://euinvoiceapi.com/docs)
-  * 📦 **TypeScript / JavaScript Client:** [`npm install @euinvoiceapi/client`](https://www.npmjs.com/package/@euinvoiceapi/client)
-  * 📖 **Interactive API Reference:** [https://euinvoiceapi.com](https://euinvoiceapi.com)
+  * 📦 **[TypeScript / JavaScript client](https://github.com/euinvoiceapi/euinvoice-api-js)** — typed REST client, published on npm as [`@euinvoiceapi/client`](https://www.npmjs.com/package/@euinvoiceapi/client).
+  * 📦 **[Local MCP adapter](https://github.com/euinvoiceapi/euinvoice-api-mcp)** — generate, validate, and parse e-invoices from compatible AI clients. Available on npm as [`@euinvoiceapi/mcp-server`](https://www.npmjs.com/package/@euinvoiceapi/mcp-server).
+  * 📦 **[Integration examples](https://github.com/euinvoiceapi/euinvoice-api-examples)** — Node.js, Python, PHP, Java, cURL, and Postman.
+  * 🧪 **[XRechnung regression testing demo](https://github.com/euinvoiceapi/euinvoice-ci-demo)** — shows how CI catches a changed purchase order reference even when both invoices pass KoSIT.
+  * 📖 **[Interactive API reference](https://euinvoiceapi.com/docs)**
 
 ---
 
