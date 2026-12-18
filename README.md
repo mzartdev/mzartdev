@@ -15,6 +15,10 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
   * 🧪 **[XRechnung regression testing demo](https://github.com/euinvoiceapi/euinvoice-ci-demo)** — shows how CI catches a changed purchase order reference even when both invoices pass KoSIT.
   * 📖 **[Interactive API reference](https://euinvoiceapi.com/docs)**
 
+* **[Async Batch](https://github.com/mzartdev/async-batch)** — TypeScript library for running batches with bounded concurrency. Stop scheduling new tasks while active work finishes, or signal active tasks to cancel. The ordered report distinguishes tasks that failed from tasks that never started.
+  * 📦 **[npm: `@mzartdev/async-batch`](https://www.npmjs.com/package/@mzartdev/async-batch)**
+  * 🧪 **[Runnable examples](https://github.com/mzartdev/async-batch-examples)**
+
 ---
 
 ### 🛠️ Core Engineering Capabilities
