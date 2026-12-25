@@ -32,5 +32,6 @@ We design, build, and operate fault-tolerant distributed systems, real-time fina
 ### 📫 Contact & Direct B2B Inquiries
 
 * 🌐 **Website & Case Studies:** [mzartdev.com](https://mzartdev.com)
-* 💼 **LinkedIn:** [linkedin.com/company/mzartdev](https://www.linkedin.com/company/mzartdev)
+* 💼 **Company LinkedIn:** [MZ Art-Dev](https://www.linkedin.com/company/mzartdev)
+* 👤 **Personal LinkedIn:** [Mateusz Zastawny](https://www.linkedin.com/in/mateuszzastawny/)
 * ✉️ **Direct Email:** [contact@mzartdev.com](mailto:contact@mzartdev.com)
